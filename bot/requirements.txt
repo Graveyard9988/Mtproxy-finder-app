@@ -3,6 +3,6 @@
 # which has no wheel for the newest Python releases and fails to compile.
 # Everything here has prebuilt wheels or is pure Python.
 aiohttp>=3.10
-cryptography>=43.0
+cryptography>=51.0.0
 python-dotenv>=1.0
 telethon>=1.36
